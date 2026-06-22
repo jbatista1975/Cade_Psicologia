@@ -1,0 +1,6 @@
+{
+  "name": "Cade Psicologia",
+  "description": "Aplicativo de psicologia para cadastrar, consultar e excluir pacientes com banco de dados SQLite local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
